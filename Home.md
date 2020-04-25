@@ -130,8 +130,8 @@ To use the project just download the files and execute "**index.html**". Note th
 There are four premade CSV files from the file "**myData.odt**" which were used while implementing the CSV-Reader.
 
 NOTE
-'''
+```
 The files "myData_semicolon.csv" and "myData_tabulator" should work as expected.
 The other two CSV files wouldn`t be parsed properly due to not realized implementation complexity.
 Nevertheless it should illustrate that self-implementation of a full fledged CSV-Reader is not recommended.
-'''
+```
