@@ -22,7 +22,7 @@ function myClass()
 }
 
 // Creating a new context by declaring an object
-var myContext = new myClass()
+var myContext = new myClass();
 var myArray = ["Hello ","Greetings ","How are you "];
 
 // Output:
@@ -49,7 +49,7 @@ function myClass()
 }
 
 // Creating a new context by declaring an object
-var myContext = new myClass()
+var myContext = new myClass();
 var myArray = ["Hello ","Greetings ","How are you "];
 
 // Output:
@@ -79,7 +79,7 @@ function myClass()
 }
 
 // Creating a new context by declaring an object
-var myContext = new myClass()
+var myContext = new myClass();
 var myArray = ["Hello ","Greetings ","How are you "];
 
 // Output:
@@ -106,7 +106,7 @@ function myClass()
 }
 
 // Creating a new context by declaring an object
-var myContext = new myClass()
+var myContext = new myClass();
 var myArray = ["Hello ","Greetings ","How are you "];
 
 // Output:
