@@ -10,3 +10,5 @@ Sources:
 * [map()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map) by [MDN Web Docs](https://developer.mozilla.org/en-US/docs/MDN/About)
 
 * [What is lexical scope?](https://stackoverflow.com/questions/1047454/what-is-lexical-scope) asked by Subba Rao and answered by AraK
+
+* [LibreOffice](https://www.libreoffice.org/) by [credits](https://www.libreoffice.org/about-us/credits/)
