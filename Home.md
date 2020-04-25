@@ -27,7 +27,7 @@ var myArray = ["Hello ","Greetings ","How are you "];
 
 // Output:
 // ["Hello undefined", "Greetings undefined", "How are you undefined"],
-// because "this.X" in "MyMethod" references to the context "map"
+// because "this.X" in "MyMethod" references to the context "map", thus is "undefined".
 console.log(myContext.myMethod(myArray));
 
 ```
