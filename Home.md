@@ -58,4 +58,34 @@ var myArray = ["Hello ","Greetings ","How are you "];
 console.log(myContext.myMethod(myArray));
 ```
 
+### 2. [Lexicallly scoped](https://stackoverflow.com/questions/1047454/what-is-lexical-scope) variable
+```javascript
+function myClass()
+{
+    this.X = "World!";
+    
+    // Lexically scoped variable. 
+    // Other variable names could be "self" and "that".
+    // This solution would be useful, when e.g. no paramteres like "thisArg" is defined.
+    var me = this
+    
+    this.myMethod = function(yourArray)
+    {
+        return yourArray.map(function(element)
+        {
+            return element + me.X;
+        })
+    }
+}
+
+// Creating a new context by declaring an object
+var myContext = new myClass()
+var myArray = ["Hello ","Greetings ","How are you "];
+
+// Output:
+// ["Hello World!", "Greetings World!", "How are you World!"],
+// because "me.X" in "MyMethod" references to the context "myContext", thus is equal to "this.X = "World!";"
+console.log(myContext.myMethod(myArray));
+```
+
 STILL IN WORK!
