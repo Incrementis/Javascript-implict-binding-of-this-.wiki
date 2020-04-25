@@ -84,7 +84,8 @@ var myArray = ["Hello ","Greetings ","How are you "];
 
 // Output:
 // ["Hello World!", "Greetings World!", "How are you World!"],
-// because "me.X" in "MyMethod" references to the context "myContext", thus is equal to "this.X = "World!";"
+// because "me.X" in "MyMethod" references to the context "myContext",
+// thus is equal to "this.X = "World!";"
 console.log(myContext.myMethod(myArray));
 ```
 
