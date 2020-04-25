@@ -5,8 +5,6 @@ This knowledge was gained:
 
 Sources:
 
-* [Array.prototype.shift()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/shift) by [MDN Web Docs](https://developer.mozilla.org/en-US/docs/MDN/About)
-
 * [map()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map) by [MDN Web Docs](https://developer.mozilla.org/en-US/docs/MDN/About)
 
 * [What is lexical scope?](https://stackoverflow.com/questions/1047454/what-is-lexical-scope) asked by Subba Rao and answered by AraK
