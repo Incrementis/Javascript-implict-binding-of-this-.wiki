@@ -89,4 +89,33 @@ var myArray = ["Hello ","Greetings ","How are you "];
 console.log(myContext.myMethod(myArray));
 ```
 
+### 3. [Callback](https://github.com/Incrementis/Javascript-higher-order-functions-/wiki) function`s [bind](https://github.com/Incrementis/Javascript-binding-/wiki) method
+
+```javascript
+function myClass()
+{
+    this.X = "World!";
+    
+    this.myMethod = function(yourArray)
+    {
+        return yourArray.map(function(element)
+        {
+            return element + this.X;
+        }.bind(this)) // bind method of callback function "function(element)"
+    }
+}
+
+// Creating a new context by declaring an object
+var myContext = new myClass()
+var myArray = ["Hello ","Greetings ","How are you "];
+
+// Output:
+// ["Hello World!", "Greetings World!", "How are you World!"],
+// because "this.X" in "MyMethod" references to the context "myContext",
+// thus is equal to "this.X = "World!";"
+console.log(myContext.myMethod(myArray));
+```
+
+## Content
+
 STILL IN WORK!
