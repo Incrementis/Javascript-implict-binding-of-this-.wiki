@@ -121,9 +121,8 @@ The user interaction part could look like the content as seen below by starting 
 
 ![ERROR: No image found!](https://github.com/Incrementis/Javascript-implict-binding-of-this-/blob/master/wiki_images/Figure1.png)
 
-* Area "File Options" should offer the possibilities to load a file and select one separator
-
+* Area "_File Options_" should offer the possibilities to load a CSV file, select one separator and parse the CSV file
+* 🅱️ utton "_START_" would parses the CSV file when pressed
+* Area "_Table Content_" should present CSV content after successfully parsed
 
 To use the project just download the files and execute "**index.html**". Note that all files(folder "**wiki_images**" excluded while folder "**files**" is optional, it is recommended) should be placed in the same folder so that the functionality of the code is guaranteed.
-
-STILL IN WORK!
