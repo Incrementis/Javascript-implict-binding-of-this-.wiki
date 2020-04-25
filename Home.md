@@ -135,5 +135,5 @@ The files "myData_semicolon.csv" and "myData_tabulator" should work as expected.
 The other two CSV files wouldn`t be parsed properly 
 due to not realized implementation complexity.
 Nevertheless it should illustrate that self-implementation 
-of a full fledged CSV-Reader is not recommended.
+of a full fledged CSV-Reader should be approached very carefully.
 ```
