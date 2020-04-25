@@ -5,6 +5,35 @@
 [NEXT PROJECT  :arrow_forward: ](#)
 ***
 
+In Javascript the possibility to use the keyword [this](https://github.com/Incrementis/Javascript-a-little-bit-about-this-/wiki) in a wrong context exists.
+
+An example follows:
+```javascript
+function myClass()
+{
+    this.X = "World!";
+    this.myMethod = function(yourArray)
+    {
+        return yourArray.map(function(element)
+        {
+            return element + this.X;
+        })
+    }
+}
+
+// Creating a new context by declaring an object
+var myContext = new myClass()
+var myArray = ["Hello ","Greetings ","How are you "];
+
+// Output:
+// ["Hello undefined", "Greetings undefined", "How are you undefined"],
+// because "this.X" in "MyMethod" references to the context "map"
+console.log(myContext.myMethod(myArray));
+
+```
+
+There should be at least three possible solutions for the case above.
+
 
 
 STILL IN WORK!
