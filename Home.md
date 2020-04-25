@@ -67,7 +67,7 @@ function myClass()
     // Lexically scoped variable. 
     // Other variable names could be "self" and "that".
     // This solution would be useful, when e.g. no paramteres like "thisArg" is defined.
-    var me = this
+    var me = this;
     
     this.myMethod = function(yourArray)
     {
