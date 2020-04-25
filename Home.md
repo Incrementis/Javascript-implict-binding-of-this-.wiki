@@ -126,3 +126,12 @@ The user interaction part could look like the content as seen below by starting 
 * Area "_Table Content_" should present CSV content after successfully parsed
 
 To use the project just download the files and execute "**index.html**". Note that all files(folder "**wiki_images**" excluded while folder "**files**" is optional, it is recommended) should be placed in the same folder so that the functionality of the code is guaranteed.
+
+There are four premade CSV files from the file "**myData.odt**" which were used while implementing the CSV-Reader.
+
+NOTE
+'''
+The files "myData_semicolon.csv" and "myData_tabulator" should work as expected.
+The other two CSV files wouldn`t be parsed properly due to not realized implementation complexity.
+Nevertheless it should illustrate that self-implementation of a full fledged CSV-Reader is not recommended.
+'''
