@@ -34,6 +34,28 @@ console.log(myContext.myMethod(myArray));
 
 There should be at least three possible solutions for the case above.
 
+### 1. Using [provided parameter](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map) "thisArg"
+```javascript
+function myClass()
+{
+    this.X = "World!";
+    this.myMethod = function(yourArray)
+    {
+        return yourArray.map(function(element)
+        {
+            return element + this.X;
+        }, this) // "map" parameter "thisArg" set with argument "this"
+    }
+}
 
+// Creating a new context by declaring an object
+var myContext = new myClass()
+var myArray = ["Hello ","Greetings ","How are you "];
+
+// Output:
+// ["Hello World!", "Greetings World!", "How are you World!"],
+// because "this.X" in "MyMethod" references to the context "myContext".
+console.log(myContext.myMethod(myArray));
+```
 
 STILL IN WORK!
